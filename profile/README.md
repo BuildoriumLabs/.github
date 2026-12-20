@@ -1,21 +1,11 @@
 # BuildoriumLabs
 
-**Learn engineering by building.**
+**Engineering with intent.**
 
-An independent engineering lab focused on hands-on learning, practical implementations, and thoughtful technical documentation.
+An independent engineering lab driven by curiosity, rigorous experimentation, and thoughtful design. We explore complex ideas and translate them into purposeful, well-crafted work.
 
-## Focus areas
+## Our principles
 
-| Track | What we build |
-| :--- | :--- |
-| Machine Learning | Algorithms, end-to-end experiments, and model evaluation |
-| System Design | Working systems, architectural patterns, and engineering trade-offs |
-
-## Our approach
-
-1. Understand the problem and its fundamentals.
-2. Implement a minimal working project.
-3. Test, measure, and compare alternatives.
-4. Document results, limitations, and next steps.
-
-New tracks will be added as the lab grows. Repositories may remain private while work is in progress.
+- **Clarity over complexity.** Make the essential ideas clear.
+- **Precision in execution.** Give every detail a purpose.
+- **Substance over spectacle.** Let the quality of the work speak for itself.
